@@ -1,0 +1,23 @@
+<resources>
+
+    <string name="app_name">SOS_Intervention</string>
+
+    <string name="titre_annuaire">Annuaire des Experts</string>
+
+    <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
+
+    <string name="titre_detail">Fiche d Intervention</string>
+
+    <string name="btn_appeler">Appeler</string>
+
+    <string name="btn_localiser">Localiser</string>
+
+    <string name="btn_devis">✉Demander un devis</string>
+
+    <string name="erreur_appel">Aucune application téléphonique disponible</string>
+
+    <string name="erreur_localisation">Aucune application de cartographie disponible</string>
+
+    <string name="erreur_email">Aucune application de messagerie disponible</string>
+
+</resources>

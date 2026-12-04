@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="vert_disponible">#4CAF50</color>
+    <color name="rouge_indisponible">#F44336</color>
+    <color name="gris_clair">#E0E0E0</color>
+    <color name="rouge_barre">#D32F2F</color>
+
+</resources>
